@@ -8,3 +8,6 @@ Check out our **[How can I contribute?](How-can-I-contribute%3F)** section.
 
   - You are a developer and searching for more details?  
 Check out our **[For developers](For-developers)** section.
+
+  - You want to know what is required to host **RSS-Bridge**?  
+Check out the **[Requirements](Requirements)** section.
