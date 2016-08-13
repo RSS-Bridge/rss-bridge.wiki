@@ -7,3 +7,6 @@
 # [For developers](For-developers)
   - [Folder structure](Folder-structure)
   - [Debug mode](Debug-mode)
+  - [Bridge API](Bridge-API)
+    - [How to create a new Bridge?](How-to-create-a-new-Bridge%3F)
+    - [BridgeAbstract](BridgeAbstract)
