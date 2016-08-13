@@ -4,7 +4,7 @@
 Check out our **[project goals](Project-goals)**.
 
   - You want to contribute and don't know how?  
-Check out our **[How can I contribute?](How-can-I-contribute%3F)** section.
+Check out our **[How can I contribute?](How-can-I-contribute)** section.
 
   - You are a developer and searching for more details?  
 Check out our **[For developers](For-developers)** section.
