@@ -1,6 +1,6 @@
 # [Home](Home)
   - [Project goals](Project-goals)
-  - [How can I contribute?](How-can-I-contribute%3F)
+  - [How can I contribute?](How-can-I-contribute)
   - [Requirements](Requirements)
   - [Screenshots](Screenshots)
 
@@ -8,5 +8,5 @@
   - [Folder structure](Folder-structure)
   - [Debug mode](Debug-mode)
   - [Bridge API](Bridge-API)
-    - [How to create a new Bridge?](How-to-create-a-new-Bridge%3F)
+    - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
