@@ -17,3 +17,13 @@
 
   - PHP 5.4 (or higher)
   - `openssl` extension enabled in PHP configuration (`php.ini`)
+
+# How can I contribute?
+
+There are many things you can do to contribute to **RSS-Bridge** as developer or as user without any knowledge in PHP or (web) development. Here are a few things:
+
+- Report broken bridges or bugs [here](https://github.com/RSS-Bridge/rss-bridge/issues)
+- Request new features or ideas (via [Issues](https://github.com/RSS-Bridge/rss-bridge/issues))
+- Add new bridges or improve the API
+- Improve documentation (this Wiki)
+- Host **RSS-Bridge** :sparkling_heart:
