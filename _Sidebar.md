@@ -1,2 +1,2 @@
-# [Home](Home.md)
-  - [Screenshots](Screenshots.md)
+# [Home](Home)
+  - [Screenshots](Screenshots)
