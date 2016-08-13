@@ -1,4 +1,5 @@
 # [Home](Home)
+  - [Project goals](Project-goals)
   - [Requirements](Requirements)
   - [Screenshots](Screenshots)
 
