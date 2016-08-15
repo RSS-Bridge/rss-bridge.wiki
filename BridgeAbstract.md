@@ -76,6 +76,7 @@ Parameter Name | Required | Type | Supported values | Description
 `values` | no | Text | `[ {"name" : option1Name, "value" : "option1Value"}, ... ]` | Values list, required with the '`list`' type
 `title` | no | Text | | Will be shown as tool-tip when mouse-hovering over the input
 `pattern` | no | Text | | Defines a pattern for an element of type `text`. The required pattern should be mentioned in the `title` attribute!
+`exampleValue` | no | Text | | Defines an example value that is shown for elements of type `text` and `number`
 
 Hence, the most basic parameter definition is the following :
 
