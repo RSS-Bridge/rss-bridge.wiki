@@ -3,3 +3,4 @@ This area is intended for developers who decide to contribute to **RSS-Bridge** 
 If you are new to **RSS-Bridge** you should make yourself familiar with some general aspects:
   - [Folder structure](Folder-structure)
   - [Debug mode](Debug-mode)
+  - [Bridge API](Bridge API)
