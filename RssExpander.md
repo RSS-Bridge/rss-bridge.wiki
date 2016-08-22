@@ -118,7 +118,6 @@ class MySiteBridge extends RssExpander{
 		$this->uri = '';
 		$this->description = 'No description provided';
 		$this->parameters = array();
-		$this->update = ``;
 	}
 
 	public function collectData(array $params){
