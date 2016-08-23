@@ -5,6 +5,7 @@
   - [Screenshots](Screenshots)
 
 # [For developers](For-developers)
+  - [Coding style policy](Coding-style-policy)
   - [Folder structure](Folder-structure)
   - [Debug mode](Debug-mode)
   - [Bridge API](Bridge-API)
