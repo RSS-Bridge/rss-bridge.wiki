@@ -1,4 +1,4 @@
-_**WORK IN PROGRESS: nothing described here should be considered as definitive**_
+_**WORK IN PROGRESS: nothing described here should be considered as definitive or mandatory**_
 ## Indentation
 
 Use two space characters for each indentation level
