@@ -6,9 +6,9 @@ _**WORK IN PROGRESS: nothing described here should be considered as definitive o
     Use two space characters for each indentation level
     ```PHP
 if ( true ){
-  echo true;
+__echo true;
 else{
-  echo false;
+__echo false;
 }
 ```
 
