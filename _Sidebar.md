@@ -12,4 +12,4 @@
     - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
     - [HttpCachingBA](HttpCachingBridgeAbstract)
-    - [RssExpander](RssExpander)
+    - [FeedExpander](FeedExpander)
