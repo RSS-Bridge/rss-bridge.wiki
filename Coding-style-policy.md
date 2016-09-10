@@ -17,9 +17,9 @@ __echo false;
 	Use one tab per indentation level (rendered as 4 spaces in GitHub)
 	```PHP
 	if(true){
-		__echo true;
+		echo true;
 	} else {
-		__echo false;
+		echo false;
 	}
 	```
 
