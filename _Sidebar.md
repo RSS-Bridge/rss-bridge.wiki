@@ -11,5 +11,4 @@
   - [Bridge API](Bridge-API)
     - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
-    - [HttpCachingBA](HttpCachingBridgeAbstract)
     - [FeedExpander](FeedExpander)
