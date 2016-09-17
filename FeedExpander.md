@@ -24,10 +24,10 @@ you should first call the parent function to initialize the item, then apply the
 
 ```PHP
 protected function parseItem($feedItem){
-        $item = parent::parseItem($feedItem);
-        $item['content'] = str_replace('rssbridge','RSS-Bridge',$feedItem->content);
+    $item = parent::parseItem($feedItem);
+    $item['content'] = str_replace('rssbridge','RSS-Bridge',$feedItem->content);
 
-	return $item;
+    return $item;
 }
 ```
 
