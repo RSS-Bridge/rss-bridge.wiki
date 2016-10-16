@@ -1,0 +1,1 @@
+* Bridges should make use of [HTTPS](https://en.wikipedia.org/wiki/HTTPS) (`https://...`) over [HTTP](https://en.wikipedia.org/wiki/HTTPS) (`http://...`) where possible
