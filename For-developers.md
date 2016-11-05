@@ -5,4 +5,6 @@ If you are new to **RSS-Bridge** you should make yourself familiar with some gen
   - [Folder structure](Folder-structure)
   - [Debug mode](Debug-mode)
   - [Bridge API](Bridge API)
+  - [Cache API](Cache API) (if you want to create your own caching type)
+  - [Format API](Format API) (if you want to create your own output format)
   - [Technical recommendations](Technical-Recommendations)
