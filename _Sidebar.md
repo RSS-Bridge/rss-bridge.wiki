@@ -2,6 +2,7 @@
   - [Project goals](Project-goals)
   - [How can I contribute?](How-can-I-contribute)
   - [Requirements](Requirements)
+  - [Installation](Installation)
   - [Screenshots](Screenshots)
 
 # [For developers](For-developers)
