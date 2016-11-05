@@ -4,7 +4,7 @@
   - [Requirements](Requirements)
   - [Screenshots](Screenshots)
 
-# [For hosts]()
+# [For hosts](For-hosts)
   - [Installation](Installation)
   - [Whitelisting](Whitelisting)
 
