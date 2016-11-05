@@ -20,7 +20,7 @@
     - [How to create a new Cache?](How-to-create-a-new-Cache)
     - [CacheInterface](CacheInterface)
   - Format API
-    - How to create a new Format?
+    - [How to create a new Format?](How-to-create-a-new-Format)
     - [FormatInterface](FormatInterface)
     - FormatAbstract
   - [Technical Recommendations](Technical-Recommendations)
