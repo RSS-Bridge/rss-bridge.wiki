@@ -22,5 +22,5 @@
   - Format API
     - [How to create a new Format?](How-to-create-a-new-Format)
     - [FormatInterface](FormatInterface)
-    - FormatAbstract
+    - [FormatAbstract](FormatAbstract)
   - [Technical Recommendations](Technical-Recommendations)
