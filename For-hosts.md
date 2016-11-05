@@ -1,0 +1,1 @@
+This area is intended for anyone who wants to host RSS-Bridge. It is assumed that you have already access to a web server with a working PHP environment. Please continue reading the [installation instructions](Installation).
