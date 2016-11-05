@@ -2,8 +2,11 @@
   - [Project goals](Project-goals)
   - [How can I contribute?](How-can-I-contribute)
   - [Requirements](Requirements)
-  - [Installation](Installation)
   - [Screenshots](Screenshots)
+
+# [For hosts]()
+  - [Installation](Installation)
+  - [Whitelisting](Whitelisting)
 
 # [For developers](For-developers)
   - [Coding style policy](Coding-style-policy)
