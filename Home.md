@@ -11,3 +11,6 @@ Check out our **[For developers](For-developers)** section.
 
   - You want to know what is required to host **RSS-Bridge**?  
 Check out the **[Requirements](Requirements)** section.
+
+  - You want to host **RSS-Bridge**?  
+Check out the **[For hosts](For-hosts)** section.
