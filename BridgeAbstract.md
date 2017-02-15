@@ -4,6 +4,7 @@ To create a new Bridge extending `BridgeAbstract` you must specify some [basic m
 
 - [`collectData`](#the-collectdata-function) (**required**)
 - [`getDescription`](#the-getdescription-function)
+- [`getMaintainer`](#the-getmaintainer-function)
 - [`getName`](#the-getname-function)
 - [`getURI`](#the-geturi-function)
 
@@ -179,6 +180,18 @@ This function returns the description of a bridge.
 ```PHP
 	public function getDescription(){
 		return self::DESCRIPTION;
+	}
+```
+
+## The `getMaintainer` function
+
+This function returns the maintainer name of a bridge.
+
+**Notice:** **RSS-Bridge** will by default return `const MAINTAINER` which is defined in the bridge, so you only have to implement this function if you require different behavior!
+
+```PHP
+	public function getMaintainer(){
+		return self::MAINTAINER;
 	}
 ```
 
