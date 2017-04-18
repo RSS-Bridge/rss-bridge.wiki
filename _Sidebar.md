@@ -3,6 +3,7 @@
   - [How can I contribute?](How-can-I-contribute)
   - [Requirements](Requirements)
   - [Screenshots](Screenshots)
+  - [Frequently Asked Questions](FAQ)
 
 # [For hosts](For-hosts)
   - [Installation](Installation)
