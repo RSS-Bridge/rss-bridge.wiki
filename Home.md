@@ -14,3 +14,6 @@ Check out the **[Requirements](Requirements)** section.
 
   - You want to host **RSS-Bridge**?  
 Check out the **[For hosts](For-hosts)** section.
+
+  - You have questions?  
+Check out the **[FAQ](FAQ)**.
