@@ -15,4 +15,6 @@
    * [10.10 'Yosemite'](https://discussions.apple.com/docs/DOC-11236)
    * [10.11 'El Capitan'](https://discussions.apple.com/docs/DOC-11237)
    * [10.12 'Sierra'](https://discussions.apple.com/docs/DOC-11238)
- * [Windows](http://www.wampserver.com/en/)
+ * Windows (Windows 7+)
+   * [WAMPSERVER](http://www.wampserver.com/en/)
+   * [XAMPP](https://www.apachefriends.org/index.html)
