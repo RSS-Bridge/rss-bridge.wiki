@@ -8,7 +8,7 @@
 # [For hosts](For-hosts)
   - [Installation](Installation)
   - [Whitelisting](Whitelisting)
-  - [Web server links](Web_server_links)
+  - [Web server links](Web-server-links)
 
 # [For developers](For-developers)
   - [Coding style policy](Coding-style-policy)
