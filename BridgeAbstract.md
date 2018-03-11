@@ -334,8 +334,6 @@ class MySiteBridge extends BridgeAbstract {
 	const URI = '';
 	const DESCRIPTION = 'No description provided';
 	const MAINTAINER = 'No maintainer';
-	const PARAMETERS = array();
-	const CACHE_TIMEOUT = 3600;
 
 	public function collectData(){
 		// Implement your bridge here!
@@ -343,3 +341,5 @@ class MySiteBridge extends BridgeAbstract {
 }
 // Imaginary empty line!
 ```
+
+Please remove the comments from the template before opening a PR!
