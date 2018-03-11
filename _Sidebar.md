@@ -5,7 +5,7 @@
   - [Screenshots](Screenshots)
   - [Frequently Asked Questions](FAQ)
 
-# [Command Line Interface (CLI)](Command-Line-Interface-(CLI))
+# [CLI](Command-Line-Interface-(CLI))
 
 # [For hosts](For-hosts)
   - [Installation](Installation)
