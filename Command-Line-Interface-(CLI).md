@@ -1,4 +1,4 @@
-RSS-Bridge supports the CLI of php. You can use the same parameters as you would normally use via the URI:
+RSS-Bridge supports calls via CLI. You can use the same parameters as you would normally use via the URI:
 
 Example:
 
