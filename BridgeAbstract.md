@@ -33,6 +33,7 @@ const URI = '';
 const DESCRIPTION = 'No description provided';
 const MAINTAINER = 'No maintainer';
 const PARAMETERS = array();
+const CACHE_TIMEOUT = 3600;
 ```
 
 ### Parameters
