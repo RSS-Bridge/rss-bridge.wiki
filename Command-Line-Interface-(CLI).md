@@ -1,6 +1,4 @@
-RSS-Bridge supports calls via CLI. You can use the same parameters as you would normally use via the URI:
-
-Example:
+RSS-Bridge supports calls via CLI. You can use the same parameters as you would normally use via the URI. Example:
 
 `php index.php action=display bridge=DansTonChat format=Json`
 
