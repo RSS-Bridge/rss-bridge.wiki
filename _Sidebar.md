@@ -10,6 +10,7 @@
 # [For hosts](For-hosts)
   - [Installation](Installation)
   - [Whitelisting](Whitelisting)
+  - [Customizations](Customizations)
 
 # [For developers](For-developers)
   - [Coding style policy](Coding-style-policy)
