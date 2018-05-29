@@ -20,6 +20,7 @@ The configuration file is split into two sections:
 * [proxy](#proxy)
 
 _Cache_: This section is all about the caching behaviour of RSS-Bridge
+
 _Proxy_: This section can be used to specify a proxy server for RSS-Bridge to utilize for fetching contents
 
 ## Cache
