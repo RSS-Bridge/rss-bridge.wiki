@@ -11,6 +11,7 @@
   - [Installation](Installation)
   - [Whitelisting](Whitelisting)
   - [Customizations](Customizations)
+  - [Custom Configuration](Custom-Configuration)
 
 # [For developers](For-developers)
   - [Coding style policy](Coding-style-policy)
