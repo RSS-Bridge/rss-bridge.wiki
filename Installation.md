@@ -10,3 +10,5 @@ For linux hosts:
 You have successfully installed RSS-Bridge.
 
 *If you do not have your own web server, you can [create one](Web-server-links) in about five minutes for free.
+
+Instructions for Docker setups are at [Docker Installation](Docker)
