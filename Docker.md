@@ -1,3 +1,5 @@
+This guide is for people who want to run RSS Bridge using Docker. If you want to run it a simple PHP Webhost environment, see [[Installation]] instead.
+
 ## Setup
 
 ```bash
