@@ -11,6 +11,7 @@
   - [Installation](Installation)
   - [Running using Docker](Docker)
   - [Whitelisting](Whitelisting)
+  - [Authentication](Authentication)
   - [Customizations](Customizations)
   - [Custom Configuration](Custom-Configuration)
 
