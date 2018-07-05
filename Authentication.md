@@ -20,7 +20,7 @@ The usage of .htaccess files requires three basic steps:
 
 ### Enable .htaccess
 
-This process depends on the server you are using. Some provides may require you to change some settings, or place/change some file. Here are some helpful links for your server (please add your own if missing :sparkling_heart:)
+This process depends on the server you are using. Some providers may require you to change some settings, or place/change some file. Here are some helpful links for your server (please add your own if missing :sparkling_heart:)
 
 - Apache: http://ask.xmodulo.com/enable-htaccess-apache.html
 
