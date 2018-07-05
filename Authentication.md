@@ -1,6 +1,6 @@
 Depending on your servers abilities you can choose between two types of authentication:
 
-* [.htaccess](#.htaccess)
+* [.htaccess](#htaccess)
 * [RSS-Bridge Authentication](#rss-bridge-authentication)
 
 **General advice**:
