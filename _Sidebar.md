@@ -4,6 +4,7 @@
   - [Requirements](Requirements)
   - [Screenshots](Screenshots)
   - [Frequently Asked Questions](FAQ)
+  - [Public Hosts](Public-hosts)
 
 # [CLI](Command-Line-Interface-(CLI))
 
