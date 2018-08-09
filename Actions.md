@@ -37,7 +37,7 @@ This example shows JSON data for a single bridge:
 The top-level JSON object contains two parameters:
 
 * [`bridges`](#bridges): A collection of bridges
-* [`total`](#total): Shows the total number of bridges
+* [`total`](#total): The total number of bridges
 
 ```JSON
 {
