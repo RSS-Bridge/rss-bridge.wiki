@@ -48,7 +48,7 @@ The top-level JSON object contains two parameters:
 
 ### `bridges`
 
-The `bridges` parameter is a collection of bridge objects. The name of each object represents the name of the bridge as needed for the [`display` action](#display-action). Each object contains parameters, most of which are optional. The following table summarizes the parameters:
+The `bridges` parameter is a collection of bridge objects. The name of each object represents the name of the bridge as needed for the [`display` action](#display). Each object contains parameters, most of which are optional. The following table summarizes the parameters:
 
 Parameter     | Optional | Description
 --------------|----------|------------
