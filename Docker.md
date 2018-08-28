@@ -29,7 +29,7 @@ version: '2'
 services:
   rss-bridge:
     volumes:
-      - whitelist.txt:/app/public/whitelist.txt
+      - ./whitelist.txt:/app/public/whitelist.txt
     build:
       context: .
     image: rssbridge/rss-bridge:latest
