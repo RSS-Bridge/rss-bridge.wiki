@@ -35,6 +35,7 @@
         **Helper functions**  
       - [`getInput`](The-getInput-function)
       - [`returnError`](The-returnError-function)
+      - [`returnClientError`](The-returnClientError-function)
     - [FeedExpander](FeedExpander)
   - [Cache API](Cache-API)
     - [How to create a new Cache?](How-to-create-a-new-Cache)
