@@ -34,6 +34,7 @@
       - [`getIcon`](The-getIcon-function)  
         **Helper functions**  
       - [`getInput`](The-getInput-function)
+      - [`getContents`](The-getContents-function)
       - [`returnError`](The-returnError-function)
       - [`returnClientError`](The-returnClientError-function)
       - [`returnServerError`](The-returnServerError-function)
