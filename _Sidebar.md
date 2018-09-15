@@ -24,6 +24,7 @@
   - [Bridge API](Bridge-API)
     - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
+      - [`collectData`](The-collectData-function)
       - [`getDescription`](The-getDescription-function)
       - [`getMaintainer`](The-getMaintainer-function)
       - [`getName`](The-getName-function)
