@@ -17,6 +17,8 @@ These steps are described in more detail below. At the end of this document you'
 
 [[images/screenshot_bridgeabstract_example_card.png]]
 
+***
+
 [[images/screenshot_bridgeabstract_example_atom.png]]
 
 </div></details><br>
