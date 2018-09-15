@@ -30,7 +30,9 @@
       - [`getMaintainer`](The-getMaintainer-function)
       - [`getName`](The-getName-function)
       - [`getURI`](The-getURI-function)
-      - [`getIcon`](The-getIcon-function)
+      - [`getIcon`](The-getIcon-function)  
+        **Helper functions**  
+      - [`getInput`](The-getInput-function)
     - [FeedExpander](FeedExpander)
   - [Cache API](Cache-API)
     - [How to create a new Cache?](How-to-create-a-new-Cache)
