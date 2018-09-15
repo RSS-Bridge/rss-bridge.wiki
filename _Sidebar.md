@@ -25,6 +25,7 @@
     - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
       - [`PARAMETERS`](const-PARAMETERS)
+      - [`queriedContext`](Read-queriedContext)
       - [`collectData`](The-collectData-function)
       - [`getDescription`](The-getDescription-function)
       - [`getMaintainer`](The-getMaintainer-function)
