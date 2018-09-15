@@ -10,7 +10,7 @@
 
 # [For hosts](For-hosts)
   - [Installation](Installation)
-  - [Running using Docker](Docker)
+  - [Docker Installation](Docker)
   - [Whitelisting](Whitelisting)
   - [Authentication](Authentication)
   - [Customizations](Customizations)
