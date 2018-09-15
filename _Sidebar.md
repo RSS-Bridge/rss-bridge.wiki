@@ -24,6 +24,7 @@
   - [Bridge API](Bridge-API)
     - [How to create a new Bridge?](How-to-create-a-new-Bridge)
     - [BridgeAbstract](BridgeAbstract)
+      - [The `getDescription` function](The-getDescription-function)
     - [FeedExpander](FeedExpander)
   - [Cache API](Cache-API)
     - [How to create a new Cache?](How-to-create-a-new-Cache)
