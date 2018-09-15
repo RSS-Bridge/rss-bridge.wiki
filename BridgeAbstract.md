@@ -1,3 +1,5 @@
+[[Test]]
+
 `BridgeAbstract` is a base class intended for standard Bridges that need to filter HTML pages for content. 
 
 To create a new Bridge extending `BridgeAbstract` you must specify some [basic metadata](#basic-metadata) implement following functions:
