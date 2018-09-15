@@ -35,6 +35,7 @@
         **Helper functions**  
       - [`getInput`](The-getInput-function)
       - [`getContents`](The-getContents-function)
+      - [`getSimpleHTMLDOM`](The-getSimpleHTMLDOM-function)
       - [`returnError`](The-returnError-function)
       - [`returnClientError`](The-returnClientError-function)
       - [`returnServerError`](The-returnServerError-function)
