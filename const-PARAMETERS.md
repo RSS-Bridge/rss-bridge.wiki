@@ -41,7 +41,7 @@ const PARAMETERS = array(
 
 **Output**
 
-[[bridge_context_named.png]]
+[[images/bridge_context_named.png]]
 
 </div></details><br>
 
@@ -107,7 +107,7 @@ const PARAMETERS = array(
 
 **Output**
 
-[[context_parameter_example.png]]
+[[images/context_parameter_example.png]]
 
 </div></details>
 
