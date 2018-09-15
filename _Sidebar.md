@@ -36,6 +36,7 @@
       - [`getInput`](The-getInput-function)
       - [`getContents`](The-getContents-function)
       - [`getSimpleHTMLDOM`](The-getSimpleHTMLDOM-function)
+      - [`getSimpleHTMLDOMCached`](The-getSimpleHTMLDOMCached-function)
       - [`returnError`](The-returnError-function)
       - [`returnClientError`](The-returnClientError-function)
       - [`returnServerError`](The-returnServerError-function)
