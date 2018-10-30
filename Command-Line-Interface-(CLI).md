@@ -8,7 +8,12 @@ RSS-Bridge requires a few parameters that must be specified on every call. Omitt
 
 ### action
 
-The `action` parameter specifies the action RSS-Bridge should take. Currently this parameter only supports the value `display` which causes RSS-Bridge to return the feed contents.
+This parameter can be set to `list` or `display`.
+
+Value | Description
+----- | -----------
+`list` | RSS-Bridge returns a JSON formatted list of bridges. Other parameters are ignored.
+`display` | RSS-Bridge returns (displays) the feed.
 
 ### bridge
 
