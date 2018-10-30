@@ -8,12 +8,12 @@ RSS-Bridge requires a few parameters that must be specified on every call. Omitt
 
 ### action
 
-This parameter can be set to `list` or `display`.
+Defines how RSS-Bridge responds to the request.
 
 Value | Description
 ----- | -----------
-`list` | RSS-Bridge returns a JSON formatted list of bridges. Other parameters are ignored.
-`display` | RSS-Bridge returns (displays) the feed.
+`action=list` | Returns a JSON formatted list of bridges. Other parameters are ignored.
+`action=display` | Returns (displays) a feed.
 
 ### bridge
 
