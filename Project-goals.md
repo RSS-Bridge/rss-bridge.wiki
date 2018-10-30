@@ -5,4 +5,4 @@
   - force their users to use their own proprietary APIs
   - require their users to come back on a regular basis in order to check for new content
 
-**RSS-Bridge** will generate feeds based on "bridges" that are developed for any site. Those bridges will collect data and extract all necessary information which is then converted into various feed formats like ATOM or RSS.
+**RSS-Bridge** will generate feeds based on "bridges" that are developed for any site. Those bridges will collect data and extract all necessary information which is then converted into various feed formats like Atom or RSS.
