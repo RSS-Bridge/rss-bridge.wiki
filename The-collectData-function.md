@@ -36,7 +36,7 @@ $item['categories'] // Array of category names
 ```
 All formats support these parameters. The formats `Plaintext` and `JSON` also support custom parameters.
 
-Parameter | ATOM | HTML | (M)RSS | Plaintext | JSON
+Parameter | Atom | HTML | (M)RSS | Plaintext | JSON
 ----------|:----:|:----:|:------:|:---------:|:---:
 `uri`|X|X|X|X|X
 `title`|X|X|X|X|X
