@@ -1,3 +1,5 @@
+# Calling functions
+
 Function calls must follow a few rules in order to maintain readability throughout the project:
 
 **Do not add whitespace before the opening parenthesis**
