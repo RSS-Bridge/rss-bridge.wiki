@@ -1,4 +1,4 @@
-# Use `elseif` instead of `else if`.
+# Use `elseif` instead of `else if`
 
 For sake of consistency `else if` is considered bad practice.
 
