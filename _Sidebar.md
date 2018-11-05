@@ -20,6 +20,7 @@
   - [Coding style policy](Coding-style-policy)
     - [Indentation](Indentation)
     - [String concatenation](String-concatenation)
+    - [Maximum line length](Maximum-line-length)
   - [Pull request policy](Pull-request-policy)
   - [Folder structure](Folder-structure)
   - [Actions](Actions)
