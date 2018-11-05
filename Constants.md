@@ -1,3 +1,5 @@
+# Use UPPERCASE for constants
+
 As in most languages, constants should be written in UPPERCASE.
 
 _Notice_: This does not apply to keywords!
