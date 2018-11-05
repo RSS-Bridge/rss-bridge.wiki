@@ -20,7 +20,7 @@ class MySuperClass { ... }
 
 _Reference_: [`PEAR.NamingConventions.ValidClassName`](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/src/Standards/PEAR/Sniffs/NamingConventions/ValidClassNameSniff.php)
 
-# Do not use final statements inside final classes.
+# Do not use final statements inside final classes
 
 Final classes cannot be extended, so it doesn't make sense to add the final keyword to class members.
 
