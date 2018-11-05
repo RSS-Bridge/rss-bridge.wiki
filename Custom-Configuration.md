@@ -14,17 +14,20 @@ __Notice__: If a parameter is not specified in your `config.ini.php` RSS-Bridge 
 
 # Available parameters
 
-The configuration file is split into three sections:
+The configuration file is split into four sections:
 
 * [cache](#cache)
 * [proxy](#proxy)
 * [authentication](#authentication)
+* [admin](#admin)
 
 _Cache_: This section is all about the caching behaviour of RSS-Bridge
 
 _Proxy_: This section can be used to specify a proxy server for RSS-Bridge to utilize for fetching contents
 
 _Authentication_: This section defines parameters to require authentication to use RSS-Bridge
+
+_Admin_: This section specifies parameters related to the administrator of your instance of RSS-Bridge
 
 ## Cache
 
@@ -93,3 +96,19 @@ Defines the user name used for login.
 ### password
 
 Defines the password used for login. Use a strong password to prevent others from guessing your login!
+
+## Admin
+
+This section provides following parameters:
+
+- [email](#email)
+
+### email
+
+Advertises an email address where people can reach the administrator.
+
+*Notice*: This address is displayed on the main page, visible to everyone!
+
+`""`    = Disabled (default)
+
+Example: `email = "admin@instance.rss-bridge.com"`
