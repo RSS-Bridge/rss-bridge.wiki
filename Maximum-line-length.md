@@ -1,4 +1,4 @@
-# Maximum line length
+# The maximum line length should not exceed 80 characters
 
 One line of code should have no more than **80 characters** (soft limit) and must never exceed **120 characters** (hard limit).
 
