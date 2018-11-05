@@ -19,6 +19,7 @@
 # [For developers](For-developers)
   - [Coding style policy](Coding-style-policy)
     - [Indentation](Indentation)
+    - [String concatenation](String-concatenation)
   - [Pull request policy](Pull-request-policy)
   - [Folder structure](Folder-structure)
   - [Actions](Actions)
