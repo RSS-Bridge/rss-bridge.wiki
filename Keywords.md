@@ -1,3 +1,5 @@
+# Use lowercase for `true`, `false` and `null`
+
 `true`, `false` and `null` must be written in lower case letters.
 
 <details><summary>Example</summary><div><br>
