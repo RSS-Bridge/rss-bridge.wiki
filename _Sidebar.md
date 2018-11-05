@@ -25,7 +25,7 @@
     - [Keywords](Keywords)
     - [Calling functions](Calling-functions)
     - [If-Statement](if-Statement)
-    - [Classes](Classes]
+    - [Classes](Classes)
   - [Pull request policy](Pull-request-policy)
   - [Folder structure](Folder-structure)
   - [Actions](Actions)
