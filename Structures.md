@@ -1,6 +1,6 @@
-# Structures
+# Structures must always be formatted as multi-line blocks
 
-Structures must follow a few rules.
+A structure should always be treated as if it contains a multi-line block.
 
 **Add a space after closing parenthesis**
 
