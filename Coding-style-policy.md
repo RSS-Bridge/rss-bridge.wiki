@@ -45,3 +45,5 @@ The following list provides an overview of all policies applied to RSS-Bridge. F
   * [Do not override methods to call their parent](Classes#do-not-override-methods-to-call-their-parent)
 * [Casting](Casting)
   * [Do not add spaces when casting](Casting#do-not-add-spaces-when-casting)
+
+_Important for editors_: Make sure to keep [CONTRIBUTING.md](https://github.com/RSS-Bridge/rss-bridge/blob/master/CONTRIBUTING.md) in sync!
