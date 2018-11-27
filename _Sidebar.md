@@ -45,6 +45,7 @@
     - [`getName`](The-getName-function)
     - [`getURI`](The-getURI-function)
     - [`getIcon`](The-getIcon-function)  
+    - [`detectParameters`](The-detectParameters-function) 
   - [FeedExpander](FeedExpander)
 # Helper functions
   - [`getInput`](The-getInput-function)
