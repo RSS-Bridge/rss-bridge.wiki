@@ -1,7 +1,8 @@
-RSS-Bridge currently supports two 'actions' which it can operate:
+RSS-Bridge currently supports three 'actions' which it can operate:
 
 1) [Display](#display) (`?action=display`)
-2) [List](#list) (`?action=list`)
+2) [Detect](#detect) (`?action=detect`)
+3) [List](#list) (`?action=list`)
 
 ## Display
 
