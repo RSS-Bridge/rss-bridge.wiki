@@ -3,4 +3,4 @@ List of public hosts run by various people. They may be running non-standard con
 - 🇮🇳 [rss-bridge.bb8.fun](https://rss-bridge.bb8.fun) by [@captn3m0](https://github.com/captn3m0) (hosted in Bengaluru, India)
 - 🇷🇺 [feed.eugenemolotov.ru](https://feed.eugenemolotov.ru) by [@em92](https://github.com/em92) (hosted in Moscow, Russia)
 - 🇫🇷 [bridge.suumitsu.eu](https://bridge.suumitsu.eu/) by [@mitsukarenai](https://github.com/mitsukarenai) (hosted in Paris, France)
-- 🇩🇪 [rss-bridge.snopyta.org](https://rss-bridge.snopyta.org) (hosted in Helsinki, Finland)
+- 🇫🇮 [rss-bridge.snopyta.org](https://rss-bridge.snopyta.org) (hosted in Helsinki, Finland)
