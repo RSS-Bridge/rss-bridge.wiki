@@ -4,3 +4,4 @@ List of public hosts run by various people. They may be running non-standard con
 - 🇷🇺 [feed.eugenemolotov.ru](https://feed.eugenemolotov.ru) by [@em92](https://github.com/em92) (hosted in Moscow, Russia)
 - 🇫🇷 [bridge.suumitsu.eu](https://bridge.suumitsu.eu/) by [@mitsukarenai](https://github.com/mitsukarenai) (hosted in Paris, France)
 - 🇫🇮 [rss-bridge.snopyta.org](https://rss-bridge.snopyta.org) (hosted in Helsinki, Finland)
+- :de: [rss.nixnet.xyz](https://rss.nixnet.xyz/) (hosted in Wunstorf, Germany)
