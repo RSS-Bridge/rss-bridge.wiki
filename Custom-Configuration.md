@@ -33,7 +33,14 @@ _Admin_: This section specifies parameters related to the administrator of your 
 
 This section provides following parameters:
 
+- [type](#type)
 - [custom_timeout](#custom_timeout)
+
+### type
+
+Defines the cache type used by RSS-Bridge.
+
+`file` = FileCache (default)
 
 ### custom_timeout
 
