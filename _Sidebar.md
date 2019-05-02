@@ -55,6 +55,7 @@
   - [`returnError`](The-returnError-function)
   - [`returnClientError`](The-returnClientError-function)
   - [`returnServerError`](The-returnServerError-function)
+  - [`defaultLinkTo`](defaultLinkTo)
 # [Cache API](Cache-API)
   - [How to create a new Cache?](How-to-create-a-new-Cache)
   - [CacheInterface](CacheInterface)
