@@ -40,10 +40,11 @@ This section provides following parameters:
 
 Defines the cache type used by RSS-Bridge.
 
-| Type    | Description  
-| ------- | -----------
-|`file`   | FileCache (default)
-|`sqlite` | SQLiteCache
+| Type       | Description  
+| -------    | -----------
+|`file`      | File based (default)
+|`sqlite`    | SQLite database
+|`memcached` | Memcached service
 
 ### custom_timeout
 
