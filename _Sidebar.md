@@ -10,6 +10,7 @@
 
 # [For hosts](For-hosts)
   - [Installation](Installation)
+  - [Updating](Updating)
   - [Docker Installation](Docker)
   - [Whitelisting](Whitelisting)
   - [Authentication](Authentication)
