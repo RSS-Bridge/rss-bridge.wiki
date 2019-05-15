@@ -21,8 +21,8 @@ The file must start with the PHP tags and end with an empty line. The closing ta
 
 **Example:**
 
-```PHP
-<?PHP
+```php
+<?php
 	// PHP code here
 // This line is empty (just imagine it!)
 ```
