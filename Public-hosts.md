@@ -6,4 +6,4 @@ List of public hosts run by various people. They may be running non-standard con
 - 🇫🇷 [sebsauvage.net/rss-bridge](https://sebsauvage.net/rss-bridge/) by [@sebsauvage](https://github.com/sebsauvage/) (hosted in France)
 - 🇫🇮 [rss-bridge.snopyta.org](https://rss-bridge.snopyta.org) (hosted in Helsinki, Finland)
 - 🇩🇪 [rss.nixnet.xyz](https://rss.nixnet.xyz/) (hosted in Wunstorf, Germany)
-- 🇫🇷 🇩🇪 [rssbridge.tomdings.com](https://rssbridge.tomdings.com/) by [@mrcoding](https://github.com/mrcoding/) Hosted (multi-homed) in France,Germany,Netherlands,Usa,etc.
+- 🇫🇷 🇩🇪 [rssbridge.tomdings.com](https://rssbridge.tomdings.com/) by [@mrcoding](https://github.com/mrcoding/) Hosted (multi-homed) in France,Germany,Netherlands,Usa,etc.  As of 2019-06-04, this site is down.  It looks like domain registration might have expired. 
