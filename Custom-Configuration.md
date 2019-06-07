@@ -14,20 +14,35 @@ __Notice__: If a parameter is not specified in your `config.ini.php` RSS-Bridge 
 
 # Available parameters
 
-The configuration file is split into four sections:
+The configuration file is split into sections:
 
+* [system](#system)
 * [cache](#cache)
 * [proxy](#proxy)
 * [authentication](#authentication)
 * [admin](#admin)
 
-_Cache_: This section is all about the caching behaviour of RSS-Bridge
+_System_: This section specifies system specific parameters
+
+_Cache_: This section is all about the caching behavior of RSS-Bridge
 
 _Proxy_: This section can be used to specify a proxy server for RSS-Bridge to utilize for fetching contents
 
 _Authentication_: This section defines parameters to require authentication to use RSS-Bridge
 
 _Admin_: This section specifies parameters related to the administrator of your instance of RSS-Bridge
+
+## System
+
+This section provides following parameters:
+
+- [timezone](#timezone)
+
+### Timezone
+
+Defines the timezone used by RSS-Bridge. This parameter can be set to any value of the values defined at https://www.php.net/manual/en/timezones.php
+
+The default value is `UTC`.
 
 ## Cache
 
