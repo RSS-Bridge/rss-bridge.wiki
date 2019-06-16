@@ -12,6 +12,7 @@
   - [Installation](Installation)
   - [Updating](Updating)
   - [Docker Installation](Docker)
+  - [Heroku Installation](Heroku-Installation)
   - [Whitelisting](Whitelisting)
   - [Authentication](Authentication)
   - [Customizations](Customizations)
