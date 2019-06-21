@@ -32,8 +32,6 @@ A context is defined as a associative array of parameters. The name of a context
 
 <details><summary>Show example</summary><div>
 
-**Warning**: This example won't work in real applications because both categories have the same set of parameters (`array()`)
-
 ```PHP
 const PARAMETERS = array(
 	'My Context 1' => array(),
@@ -46,8 +44,6 @@ const PARAMETERS = array(
 [[images/bridge_context_named.png]]
 
 </div></details><br>
-
-**Warning**: Multiple contexts with the same set of parameters are not allowed!
 
 _Notice_: The name of a context can be left empty if only one context is needed!
 
