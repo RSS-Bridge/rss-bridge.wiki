@@ -5,7 +5,7 @@ You can run it on Heroku for free, however make sure your RSS reader interval is
 You can increase your Heroku hours to 1000 a month from 550 a month by simply verifying your account with a credit card.
 
 ## Deploy button
-You can simply press the button below to easily deploy RSS Bridge on Heroku. Or you can follow the manual instructions given below.
+You can simply press the button below to easily deploy RSS Bridge on Heroku and use the default bridges. Or you can follow the manual instructions given below.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/RSS-Bridge/rss-bridge)
 
