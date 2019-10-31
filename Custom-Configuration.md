@@ -145,6 +145,7 @@ Example: `email = "admin@instance.rss-bridge.com"`
 This section provides following parameters:
 
 - [output](#output)
+- [report_limit](#report_limit)
 
 ### output
 
@@ -155,3 +156,9 @@ Defines how error messages are returned by RSS-Bridge
 `http`: As HTTP error message
 
 `none`: No errors are reported
+
+### report_limit
+
+Defines how often an error must occur before it is reported to the user
+
+`report_limit`: 1 (default)
