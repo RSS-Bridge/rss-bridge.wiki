@@ -32,6 +32,7 @@
     - [If-Statements](if-Statement)
     - [Classes](Classes)
     - [Casting](Casting)
+    - [Arrays](Arrays)
   - [Pull request policy](Pull-request-policy)
   - [Folder structure](Folder-structure)
   - [Actions](Actions)
