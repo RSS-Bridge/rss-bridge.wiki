@@ -11,3 +11,4 @@ List of public hosts run by various people. They may be running non-standard con
 |🇫🇷 🇩🇪|[create.rss4fun.xyz](https://create.rss4fun.xyz/) by [@mrcoding](https://github.com/mrcoding/)|![Status](https://img.shields.io/website/https/rssbridge.tomdings.com.svg)| Hosted (multi-homed) in France, Germany, Netherlands, USA, Nl etc. [Added Locations: Dallas,Las Vegas,Seattle and London | Hosts: 47]
 |🇫🇷|[bridge.easter.fr](https://bridge.easter.fr/) by [@chatainsim](https://github.com/chatainsim)|![Status](https://img.shields.io/website/https/bridge.easter.fr.svg)|Hosted in Roubaix, France
 |🇫🇷|[wtf.roflcopter.fr/rss-bridge](https://wtf.roflcopter.fr/rss-bridge/) by [roflcopter.fr](https://wtf.roflcopter.fr/)|![Status](https://img.shields.io/website/https/wtf.roflcopter.fr/rss-bridge.svg)|Hosted in France
+| | https://rssbridge.fossdaily.xyz/ |
