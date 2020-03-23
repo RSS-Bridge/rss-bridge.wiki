@@ -3,7 +3,7 @@ List of public hosts run by various people. They may be running non-standard con
 | Flag | Host | Status | Comment |
 |:----:|------|--------|---------|
 |🇮🇳|[rss-bridge.bb8.fun](https://rss-bridge.bb8.fun) by [@captn3m0](https://github.com/captn3m0)|![Status](https://img.shields.io/website/https/rss-bridge.bb8.fun.svg)|Hosted in Bengaluru, India
-|🇷🇺|[feed.eugenemolotov.ru](https://feed.eugenemolotov.ru) by [@em92](https://github.com/em92)|![Status](https://img.shields.io/website/https/feed.eugenemolotov.ru.svg)|Hosted in Moscow, Russia
+|🇳🇱|[feed.eugenemolotov.ru](https://feed.eugenemolotov.ru) by [@em92](https://github.com/em92)|![Status](https://img.shields.io/website/https/feed.eugenemolotov.ru.svg)|Hosted in Amsterdam, Netherlands
 |🇫🇷|[bridge.suumitsu.eu](https://bridge.suumitsu.eu/) by [@mitsukarenai](https://github.com/mitsukarenai)|![Status](https://img.shields.io/website/https/bridge.suumitsu.eu.svg)|Hosted in Paris, France
 |🇫🇷|[sebsauvage.net/rss-bridge](https://sebsauvage.net/rss-bridge/) by [@sebsauvage](https://github.com/sebsauvage/)|![Status](https://img.shields.io/website/https/sebsauvage.net/rss-bridge.svg)|Hosted in France
 |🇫🇮|[rss-bridge.snopyta.org](https://rss-bridge.snopyta.org)|![Status](https://img.shields.io/website/https/rss-bridge.snopyta.org.svg)|Hosted in Helsinki, Finland
