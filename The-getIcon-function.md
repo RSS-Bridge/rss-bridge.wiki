@@ -4,6 +4,6 @@ If no icon is specified by the bridge, RSS-Bridge will use a default location: `
 
 ```PHP
 	public function getIcon(){
-		return self::URI . '/favicon.ico';
+		return static::URI . '/favicon.ico';
 	}
 ```
