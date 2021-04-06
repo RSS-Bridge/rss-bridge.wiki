@@ -36,4 +36,3 @@ In order to globally whitelist all bridges, open the `whitelist.txt` file, remov
 ```TEXT
 *
 ```
-If you have trouble creating the file, you can simply [download and use `whitelist.txt`](https://bridge.suumitsu.eu/whitelist.txt) from Mitsu's bridge.
