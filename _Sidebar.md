@@ -50,6 +50,7 @@
     - [`getIcon`](The-getIcon-function)  
     - [`detectParameters`](The-detectParameters-function) 
   - [FeedExpander](FeedExpander)
+  - [`XPathAbstract`](XPathAbstract)
 # Helper functions
   - [`getInput`](The-getInput-function)
   - [`getContents`](The-getContents-function)
