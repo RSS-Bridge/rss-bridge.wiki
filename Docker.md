@@ -2,12 +2,18 @@ This guide is for people who want to run RSS Bridge using Docker. If you want to
 
 ## Setup
 
+### Create the container
+
 ```bash
 docker create \
 --name=rss-bridge \
 --volume </local/custom/path>:/config \
 --publish 3000:80 \
 rssbridge/rss-bridge:latest
+```
+### Run it
+```bash
+docker start rss-bridge
 ```
 
 And access it using `http://IP_Address:3000`. If you'd like to run a specific version, you can run it by:
