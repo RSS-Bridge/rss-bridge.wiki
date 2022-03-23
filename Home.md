@@ -1,4 +1,4 @@
-Read the documentation [here](http://rss-bridge.github.io/rss-bridge/)
+Read the documentation [here](https://rss-bridge.github.io/rss-bridge/)
 
 
 <details><summary>Backup of the old wiki</summary><div><br>
